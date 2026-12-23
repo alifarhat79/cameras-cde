@@ -46,6 +46,7 @@ class MainActivity : Activity() {
     private var seleccion = 0
     private var enGrande = -1          // índice de la cámara en pantalla completa, -1 = grilla
     private var tragarAtras = false
+    private lateinit var actualizador: Actualizador
     private var okLargo = false        // OK se mantuvo apretado: ya se cambió de modo
     private val handler = Handler(Looper.getMainLooper())
     private var avisoRed: ConnectivityManager.NetworkCallback? = null
@@ -92,6 +93,8 @@ class MainActivity : Activity() {
 
         escucharInternet()
         escucharAtras()
+        actualizador = Actualizador(this)
+        actualizador.empezar()
 
         // Si el aparato no puede reproducir todas las cámaras juntas, rotan (se puede cambiar con 0 o Menú).
         val preferido = getSharedPreferences("ajustes", MODE_PRIVATE)
@@ -555,6 +558,7 @@ class MainActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
+        if (::actualizador.isInitialized) actualizador.alVolver()
         if (rotando) {
             celdas.forEach { it.reanudar() }
             if (!rotacionPausada) {
@@ -572,7 +576,14 @@ class MainActivity : Activity() {
         super.onPause()
     }
 
+    /** Respuesta del instalador de Android cuando se baja una actualización. */
+    override fun onNewIntent(intent: android.content.Intent) {
+        super.onNewIntent(intent)
+        actualizador.alResponderInstalador(intent)
+    }
+
     override fun onDestroy() {
+        actualizador.detener()
         avisoRed?.let {
             try {
                 (getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager).unregisterNetworkCallback(it)

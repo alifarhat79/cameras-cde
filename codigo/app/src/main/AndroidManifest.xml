@@ -4,6 +4,8 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <!-- Para saber cuándo vuelve internet y recargar las cámaras solas -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Para instalar las actualizaciones que la app baja de GitHub -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 
     <!-- Funciona en TV (control remoto) y también en celular o tablet -->
     <uses-feature android:name="android.software.leanback" android:required="false" />

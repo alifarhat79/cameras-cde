@@ -11,4 +11,7 @@ Neves) desde la página oficial de Portal da Cidade Foz.
 Ese link siempre baja la versión más nueva. En la TV se puede abrir con la app
 **Downloader** (Fire TV / Google TV) o con el navegador.
 
+Una vez instalada, la app avisa sola cuando hay una versión nueva y se
+actualiza desde la misma TV.
+
 La guía completa está en [LEEME.md](LEEME.md).

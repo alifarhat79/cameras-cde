@@ -26,15 +26,21 @@ En grande se puede tocar **Som** para escuchar el sonido.
 **Modo rotación (TV)**: muchas TV sólo pueden reproducir 2 videos a la vez
 (el Mi TV MSSP3, por ejemplo); con 6 juntos, 5 se congelan. En esos aparatos la
 app entra sola en rotación: una cámara a pantalla completa por 30 segundos y
-pasa a la siguiente (la que viene ya se va conectando de fondo).
+pasa a la siguiente.
 
 | Control en rotación | Qué hace |
 |---|---|
 | ← → (o canal +/−) | Cámara anterior / siguiente |
 | OK | Detener la rotación en esta cámara / seguir |
 | Números 1 a 6 | Ir a esa cámara |
-| 0 o Menú | Cambiar entre rotación y grilla (queda guardado) |
+| Mantener OK (o 0 / Menú) | Cambiar entre rotación y grilla de 6 (queda guardado) |
 | Atrás | Salir |
+
+**Actualización automática**: unos 20 segundos después de abrir (y después
+cada 6 horas) la app se fija en GitHub si hay una versión nueva. Si la hay,
+aparece "Hay una versión nueva" → **Actualizar**. La primera vez Android pide
+permitir "instalar apps desconocidas" para Cameras CDE: activarlo y volver con
+Atrás. Después se confirma la instalación con OK.
 
 **Verificación de seguridad**: el sitio usa Cloudflare. Al abrir, la primera
 cámara hace la verificación (puede tardar alrededor de un minuto en una TV) y

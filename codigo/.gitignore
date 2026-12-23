@@ -1,0 +1,9 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+# La firma del APK y su contraseña no se suben a ningún lado
+keystore.properties
+firma/

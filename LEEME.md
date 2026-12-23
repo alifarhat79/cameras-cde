@@ -36,6 +36,9 @@ pasa a la siguiente.
 | Mantener OK (o 0 / Menú) | Cambiar entre rotación y grilla de 6 (queda guardado) |
 | Atrás | Salir |
 
+**Instalar en otra TV**: en la app Downloader escribir el código **7574842**
+(baja siempre la última versión).
+
 **Actualización automática**: unos 20 segundos después de abrir (y después
 cada 6 horas) la app se fija en GitHub si hay una versión nueva. Si la hay,
 aparece "Hay una versión nueva" → **Actualizar**. La primera vez Android pide
